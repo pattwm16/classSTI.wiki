@@ -10,4 +10,4 @@
 
 # Other	
 
- [Troubleshooting]()
+ [Troubleshooting](Troubleshooting)
