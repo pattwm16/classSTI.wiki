@@ -6,6 +6,8 @@
 
  [FastX and Stronghold](Working-with-within-Stronghold)		
 
+ [Speeding up the workflow](Creating-artificial-data)
+
 # Code		
 
 # Other	
