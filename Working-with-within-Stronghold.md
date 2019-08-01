@@ -2,10 +2,6 @@ Working with data contained within Stronghold can cause some things to be more d
 
 ## FastX
 
-### Starting up FastX, quickly
-
-Users can only interact with Stronghold by using FastX. You can set up a shortcut to start-up FastX using the [Apptivate](http://www.apptivateapp.com/) service on MacOS. I personally set mine to <kbd>CMD</kbd> + <kbd>SHFT</kbd> + <kbd>X</kbd>.
-
 ### Getting to Stronghold
 
 FastX requires instructions to figure out where you want it to connect. You need to follow a couple of steps before you can begin to set it up (**NB**: I am doing this for Mac, PC users need to follow different instructions)
@@ -24,7 +20,7 @@ FastX requires instructions to figure out where you want it to connect. You need
 
     You should then click "Save".
 
-These steps will allow you to connect to Brown University CS Department computers. We need to do something slightly different to connect to Stronghold. 
+    These steps will allow you to connect to Brown University CS Department computers. We need to do something slightly different to connect to Stronghold. 
 
 4. Again, run FastX. Click the plus sign at the top right to add a new connection configuration. You’ll be presented with two options, “ssh” and “gateway”. Select ssh.
 
@@ -37,3 +33,7 @@ These steps will allow you to connect to Brown University CS Department computer
     You should then click "Save".
 
 You'll now have a profile for URSA Stronghold. When you click on this profile, you'll be prompted for your password and for two-factor authentication. You should then be able to hit the plus button in the upper right-hand corner (tooltip should say "Start new session"). Hit that plus button and select `ursa-lnx1`. You should now be connected to URSA Stronghold!
+
+### Starting up FastX, quickly
+
+Users can only interact with Stronghold by using FastX. You can set up a shortcut to start-up FastX using the [Apptivate](http://www.apptivateapp.com/) service on MacOS. I personally set mine to <kbd>CMD</kbd> + <kbd>SHFT</kbd> + <kbd>X</kbd>.
