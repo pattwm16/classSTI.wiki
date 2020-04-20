@@ -8,7 +8,7 @@
 
  [Speeding up the workflow](Creating-artificial-data)
 
-# Code		
+# Methods		
 
 # Other	
 
